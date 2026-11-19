@@ -270,10 +270,15 @@ https://drive.google.com/drive/folders/1NwLlyh8mbJGsg5NOuuzFWtdSj0rdpLh7?usp=sha
 
 ---
 
+## Contributors
+
+- Rehaan Sudhir (@rehaan0007)
+- Mrutyunjay Manas Sahu (@blackoilcan)
+
 ## 📝 License
 
 MIT License — feel free to use for personal or commercial projects.
 
 ---
 
-Made with ❤️ by the Thriftyy Team
+
